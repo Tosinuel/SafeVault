@@ -53,5 +53,4 @@ dotnet test
 - Expand RBAC to use claims/roles from an identity provider and integrate with ASP.NET Core authentication middleware.
 - Add integration tests and secrets-safe CI configuration for true end-to-end validation.
 
-If you want, I can add a GitHub Actions matrix for multiple .NET versions or implement an example `Users` repository method that executes queries against a local test database.
 

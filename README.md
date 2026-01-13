@@ -2,10 +2,9 @@
 
 Minimal C#/.NET example implementing secure input handling, parameterized queries, authentication, and tests for SQLi and XSS.
 
-Run tests:
+Run tests from the project folder:
 
 ```powershell
-cd "C:\Users\expre\Documents\C# Programming\SafeVault"
 dotnet restore
 dotnet test
 ```
